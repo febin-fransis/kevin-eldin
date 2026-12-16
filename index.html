@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kevin &amp; Eldin — Wedding Invitation | 25 January 2027</title>
+  <meta name="description" content="Together with their families, Kevin &amp; Eldin invite you to celebrate their wedding on 25 January 2027 at St. Johns Puthenpally, Chingavanam." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Slide-out Menu Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Site navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-brand">Kevin &amp; Eldin</span>
+      <button class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="#invitation" data-nav="invitation">Invitation</a></li>
+      <li><a href="#our-day" data-nav="our-day">Our Day</a></li>
+      <li><a href="#gallery" data-nav="gallery">Gallery</a></li>
+      <li><a href="#venue" data-nav="venue">Venue</a></li>
+      <li><a href="#rsvp" data-nav="rsvp">RSVP</a></li>
+      <li><button type="button" class="drawer-action" data-modal="giftsModal">Our Gift Wishes</button></li>
+      <li><button type="button" class="drawer-action" data-modal="contactModal">Contact Us</button></li>
+    </ul>
+  </aside>
+
+  <main class="page-wrapper">
+    <!-- ==================== 1. INVITATION (HERO) ==================== -->
+    <header class="hero" id="invitation">
+      <div class="hero-media">
+        <img src="assets/hero-couple.jpg" alt="Kevin and Eldin embracing at golden hour" class="hero-bg-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <!-- Floral corner decorations -->
+      <img src="assets/floral-corner.jpg" alt="" aria-hidden="true" class="floral floral-hero-tl" />
+      <img src="assets/floral-corner.jpg" alt="" aria-hidden="true" class="floral floral-hero-bl" />
+      <img src="assets/floral-corner.jpg" alt="" aria-hidden="true" class="floral floral-hero-tr" />
+
+      <!-- Hamburger Menu Trigger -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="hero-inner">
+        <div class="hero-spacer"></div>
+        <div class="hero-content">
+          <p class="hero-kicker">
+            <span class="ornament-line"></span>
+            <svg class="mini-sprig" viewBox="0 0 24 16" fill="none" aria-hidden="true">
+              <path d="M2 14C6 10 10 6 14 2M14 2C11 4 8 4 6 3M14 2C14 5 15 8 18 9M9 7C6 8 4 7 3 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+            <span>Together with their families</span>
+            <svg class="mini-sprig flipped" viewBox="0 0 24 16" fill="none" aria-hidden="true">
+              <path d="M2 14C6 10 10 6 14 2M14 2C11 4 8 4 6 3M14 2C14 5 15 8 18 9M9 7C6 8 4 7 3 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+            <span class="ornament-line"></span>
+          </p>
+
+          <h1 class="hero-names">
+            <span class="name-first">Kevin</span>
+            <span class="name-amp">&amp;</span>
+            <span class="name-second">Eldin</span>
+          </h1>
+
+          <p class="hero-subtitle">are getting married</p>
+
+          <div class="gold-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <span class="divider-diamond">&#10022;</span>
+            <span class="divider-line"></span>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="17" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+                <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01" stroke-linecap="round" />
+              </svg>
+              <span>25 January 2027</span>
+            </div>
+            <div class="hero-meta-item">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 1 1 13 0c0 5.2-6.5 11-6.5 11z" />
+                <circle cx="12" cy="10" r="2.2" />
+              </svg>
+              <span>St. Johns Puthenpally, Chingavanam</span>
+            </div>
+          </div>
+
+          <p class="hero-quote">
+            Two hearts, one beautiful journey.<br />
+            We invite you to celebrate the beginning of our forever.
+          </p>
+
+          <div class="hero-cta-wrap">
+            <svg class="cta-leaf cta-leaf-left" viewBox="0 0 42 28" fill="none" aria-hidden="true">
+              <path d="M40 24C29 21 17 14 6 4" stroke="#6E7D5B" stroke-width="1.4" stroke-linecap="round"/>
+              <path d="M26 19C24 13 18 11 14 13C17 17 21 19 26 19Z" fill="#7B8C67" opacity="0.85"/>
+              <path d="M17 12C15 7 9 6 6 8C9 12 13 13 17 12Z" fill="#8C9E76" opacity="0.85"/>
+              <path d="M33 22C35 17 31 13 27 14C28 18 30 21 33 22Z" fill="#6D7E5A" opacity="0.85"/>
+            </svg>
+            <a href="#rsvp" class="btn-gold-pill" data-scroll-target="rsvp">YOU ARE CORDIALLY INVITED</a>
+            <svg class="cta-leaf cta-leaf-right" viewBox="0 0 42 28" fill="none" aria-hidden="true">
+              <path d="M2 24C13 21 25 14 36 4" stroke="#6E7D5B" stroke-width="1.4" stroke-linecap="round"/>
+              <path d="M16 19C18 13 24 11 28 13C25 17 21 19 16 19Z" fill="#7B8C67" opacity="0.85"/>
+              <path d="M25 12C27 7 33 6 36 8C33 12 29 13 25 12Z" fill="#8C9E76" opacity="0.85"/>
+              <path d="M9 22C7 17 11 13 15 14C14 18 12 21 9 22Z" fill="#6D7E5A" opacity="0.85"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== STICKY NAVIGATION PILL BAR ==================== -->
+    <nav class="pill-nav-section" id="pillNavSection" aria-label="Section navigation">
+      <div class="pill-nav" id="pillNav">
+        <a href="#invitation" class="nav-pill active" data-target="invitation">
+          <svg class="pill-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3.3 3.5 10.6a1 1 0 0 0 .65 1.76H6v7.14a1 1 0 0 0 1 1h3.5v-5.5h3v5.5H17a1 1 0 0 0 1-1v-7.14h1.85a1 1 0 0 0 .65-1.76L12 3.3z"/>
+          </svg>
+          <span>Invitation</span>
+        </a>
+        <a href="#our-day" class="nav-pill" data-target="our-day">
+          <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="9.5" cy="13" r="5" />
+            <circle cx="14.5" cy="13" r="5" />
+            <path d="M14.5 6.2 15.8 4.5M14.5 6.2 13.2 4.5" stroke-linecap="round"/>
+          </svg>
+          <span>Our Day</span>
+        </a>
+        <a href="#gallery" class="nav-pill" data-target="gallery">
+          <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <circle cx="8.5" cy="10" r="1.4" fill="currentColor" stroke="none" />
+            <path d="M5 17l4.5-4.5 3.5 3.5 2.5-2.5L19 17" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Gallery</span>
+        </a>
+        <a href="#venue" class="nav-pill" data-target="venue">
+          <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 21s-6-5.4-6-10.5a6 6 0 1 1 12 0C18 15.6 12 21 12 21z" />
+            <circle cx="12" cy="10.5" r="2" />
+          </svg>
+          <span>Venue</span>
+        </a>
+        <a href="#rsvp" class="nav-pill" data-target="rsvp">
+          <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m4 7 8 6 8-6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>RSVP</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- ==================== SECTIONS CONTAINER ==================== -->
+    <div class="content-container">
+      <!-- ==================== 2. OUR DAY SECTION ==================== -->
+      <section class="page-section" id="our-day" aria-label="Our Day and Countdown">
+        <div class="two-col-grid">
+          <!-- Countdown Card -->
+          <article class="card card-countdown">
+            <img src="assets/floral-corner.jpg" alt="" aria-hidden="true" class="floral floral-card-bl" />
+            <div class="card-inner-frame">
+              <div class="section-heading-row">
+                <span class="heading-rule"></span>
+                <h2 class="countdown-title">COUNTING DOWN TO FOREVER</h2>
+                <span class="heading-rule"></span>
+              </div>
+
+              <div class="countdown-boxes" id="countdownTimer" aria-live="polite">
+                <div class="count-box">
+                  <span class="count-value" id="cdDays">00</span>
+                  <span class="count-label">Days</span>
+                </div>
+                <div class="count-box">
+                  <span class="count-value" id="cdHours">00</span>
+                  <span class="count-label">Hours</span>
+                </div>
+                <div class="count-box">
+                  <span class="count-value" id="cdMinutes">00</span>
+                  <span class="count-label">Minutes</span>
+                </div>
+                <div class="count-box">
+                  <span class="count-value" id="cdSeconds">00</span>
+                  <span class="count-label">Seconds</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Our Special Day Card -->
+          <article class="card card-special-day">
+            <img src="assets/floral-corner.jpg" alt="" aria-hidden="true" class="floral floral-card-tr" />
+            <div class="special-day-layout">
+              <div class="special-day-info">
+                <h2 class="script-heading">Our Special Day</h2>
+
+                <ul class="detail-list">
+                  <li>
+                    <span class="detail-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                        <rect x="3" y="4" width="18" height="17" rx="2" />
+                        <path d="M16 2v4M8 2v4M3 10h18" />
+                      </svg>
+                    </span>
+                    <div>
+                      <strong>Date</strong>
+                      <span>Monday, 25 January 2027</span>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="detail-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M12 7v5l3 2" stroke-linecap="round" />
+                      </svg>
+                    </span>
+                    <div>
+                      <strong>Time</strong>
+                      <span>To be announced</span>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="detail-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                        <path d="M12 21s-6-5.4-6-10.5a6 6 0 1 1 12 0C18 15.6 12 21 12 21z" />
+                        <circle cx="12" cy="10.5" r="2" />
+                      </svg>
+                    </span>
+                    <div>
+                      <strong>Venue</strong>
+                      <span>St. Johns Puthenpally, Chingavanam</span>
+                    </div>
+                  </li>
+                </ul>
+
+                <div class="special-day-actions">
+                  <a href="#venue" class="btn-olive-pill" data-scroll-target="venue">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                      <path d="M12 21s-6-5.4-6-10.5a6 6 0 1 1 12 0C18 15.6 12 21 12 21z" />
+                      <circle cx="12" cy="10.5" r="2" />
+                    </svg>
+                    <span>Venue Details</span>
+                  </a>
+                  <button type="button" class="btn-outline-pill" id="addToCalendarBtn">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <rect x="3" y="4" width="18" height="17" rx="2" />
+                      <path d="M16 2v4M8 2v4M3 10h18M9 15l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>Add to Calendar</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="polaroid-wrap">
+                <figure class="polaroid polaroid-right" role="button" tabindex="0" data-gallery-index="1" aria-label="View St. Johns Puthenpally photo in gallery">
+                  <img src="assets/st-johns-church.jpg" alt="St. Johns Puthenpally, Chingavanam" />
+                </figure>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== 3. GALLERY SECTION ==================== -->
+      <section class="page-section" id="gallery" aria-label="Photo Gallery">
+        <article class="card card-beginning card-gallery-wide">
+          <img src="assets/floral-corner.jpg" alt="" aria-hidden="true" class="floral floral-card-bl" />
+          <img src="assets/floral-corner.jpg" alt="" aria-hidden="true" class="floral floral-card-tr" />
+          <div class="gallery-section-layout">
+            <div class="polaroid-wrap">
+              <figure class="polaroid polaroid-left" role="button" tabindex="0" data-gallery-index="2" aria-label="View wedding rings photo in gallery">
+                <img src="assets/wedding-rings.jpg" alt="Two gold wedding bands resting on a blush velvet cushion" />
+              </figure>
+            </div>
+
+            <div class="beginning-content">
+              <h2 class="script-heading script-heading-lg">A Beautiful Beginning</h2>
+              <p class="beginning-copy">
+                Two hearts, one promise, and a lifetime of memories.
+              </p>
+
+              <div class="gallery-strip">
+                <button type="button" class="strip-thumb" data-gallery-index="0" aria-label="Open couple photo">
+                  <img src="assets/hero-couple.jpg" alt="Kevin and Eldin at golden hour" />
+                </button>
+                <button type="button" class="strip-thumb" data-gallery-index="1" aria-label="Open church photo">
+                  <img src="assets/st-johns-church.jpg" alt="St. Johns Puthenpally" />
+                </button>
+                <button type="button" class="strip-thumb" data-gallery-index="2" aria-label="Open wedding rings photo">
+                  <img src="assets/wedding-rings.jpg" alt="Wedding bands" />
+                </button>
+              </div>
+
+              <button type="button" class="btn-gold-pill-sm" id="viewGalleryBtn">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <circle cx="8.5" cy="10" r="1.4" fill="currentColor" stroke="none" />
+                  <path d="M5 17l4.5-4.5 3.5 3.5 2.5-2.5L19 17" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>View Gallery</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== 4. VENUE SECTION ==================== -->
+      <section class="page-section" id="venue" aria-label="Wedding Venue">
+        <article class="card card-venue">
+          <img src="assets/floral-corner.jpg" alt="" aria-hidden="true" class="floral floral-card-bl" />
+          <div class="venue-layout">
+            <div class="venue-info">
+              <div class="section-heading-row venue-heading-row">
+                <span class="heading-rule"></span>
+                <h2 class="script-heading script-heading-rsvp">Ceremony Venue</h2>
+                <span class="heading-rule"></span>
+              </div>
+
+              <h3 class="venue-name">St. Johns Puthenpally, Chingavanam</h3>
+              <p class="venue-address">MC Road (SH 1), Chingavanam P.O., Kottayam, Kerala 686532</p>
+              <p class="venue-note">
+                Join us as we exchange our vows in prayer and joy on Monday, 25 January 2027.
+                Pan, zoom, or open directions directly on the interactive Google Map.
+              </p>
+
+              <div class="special-day-actions">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=9.5175,76.5246"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-olive-pill"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                    <path d="M12 21s-6-5.4-6-10.5a6 6 0 1 1 12 0C18 15.6 12 21 12 21z" />
+                    <circle cx="12" cy="10.5" r="2" />
+                  </svg>
+                  <span>Get Directions</span>
+                </a>
+                <button type="button" class="btn-outline-pill" data-modal="contactModal">
+                  <span>Travel &amp; Contact Info</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="venue-map-card">
+              <iframe
+                title="Interactive Google Map of St. Johns Puthenpally, Chingavanam"
+                src="https://maps.google.com/maps?q=9.5175,76.5246+(St.+Johns+Puthenpally,+Chingavanam)&hl=en&z=16&output=embed"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== 5. KINDLY RSVP SECTION ==================== -->
+      <section class="page-section" id="rsvp" aria-label="Kindly RSVP">
+        <article class="card card-rsvp">
+          <img src="assets/floral-corner.jpg" alt="" aria-hidden="true" class="floral floral-card-tr-lg" />
+          <img src="assets/floral-corner.jpg" alt="" aria-hidden="true" class="floral floral-card-bl" />
+          <div class="rsvp-inner">
+            <div class="rsvp-header">
+              <div class="section-heading-row rsvp-heading-row">
+                <span class="heading-rule"></span>
+                <h2 class="script-heading script-heading-rsvp">Kindly RSVP</h2>
+                <span class="heading-rule"></span>
+              </div>
+              <p class="rsvp-subtitle">Please let us know whether you will be joining us.</p>
+            </div>
+
+            <form id="rsvpForm" class="rsvp-form" novalidate>
+              <div class="form-row-2">
+                <div class="field-group">
+                  <input
+                    type="text"
+                    id="guestName"
+                    name="guestName"
+                    placeholder="Your Full Name *"
+                    required
+                    aria-label="Your Full Name"
+                  />
+                </div>
+                <div class="field-group">
+                  <input
+                    type="tel"
+                    id="guestPhone"
+                    name="guestPhone"
+                    placeholder="Mobile Number *"
+                    required
+                    aria-label="Mobile Number"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field-group select-wrap">
+                  <select id="attendStatus" name="attendStatus" required aria-label="Will you attend?">
+                    <option value="" disabled selected>Will you attend? *</option>
+                    <option value="Joyfully Accepts">Joyfully Accepts</option>
+                    <option value="Regretfully Declines">Regretfully Declines</option>
+                  </select>
+                </div>
+                <div class="field-group select-wrap">
+                  <select id="guestCount" name="guestCount" aria-label="Number of Guests">
+                    <option value="" disabled selected>Number of Guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="7">7 Guests</option>
+                    <option value="8">8 Guests</option>
+                    <option value="9">9 Guests</option>
+                    <option value="10">10 Guests</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <textarea
+                  id="guestMessage"
+                  name="guestMessage"
+                  rows="3"
+                  placeholder="Your Message (Optional)"
+                  aria-label="Your Message (Optional)"
+                ></textarea>
+              </div>
+
+              <p class="form-error" id="rsvpError" role="alert" hidden></p>
+
+              <button type="submit" class="btn-submit-rsvp" id="rsvpSubmitBtn">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M21.4 3.2a1 1 0 0 0-1-.15L2.7 10.6a1 1 0 0 0 .06 1.86l6.75 2.45 2.45 6.75a1 1 0 0 0 1.86.06l7.55-17.7a1 1 0 0 0-.02-.82zM10.4 13.7l6.6-6.6-4.7 11.1-1.9-4.5z"/>
+                </svg>
+                <span id="rsvpSubmitLabel">Submit RSVP</span>
+              </button>
+            </form>
+
+            <div class="rsvp-confirmation" id="rsvpConfirmation" hidden>
+              <div class="confirm-badge">&#10003;</div>
+              <h3 class="confirm-title">Thank You for Your Response!</h3>
+              <p class="confirm-summary" id="rsvpSummaryText"></p>
+              <button type="button" class="btn-outline-pill" id="editRsvpBtn">Update RSVP</button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== QUICK LINKS ROW ==================== -->
+      <section class="quick-links-bar" aria-label="Quick actions">
+        <button type="button" class="quick-link" data-modal="giftsModal">
+          <svg class="quick-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <rect x="3" y="8" width="18" height="4" rx="1" />
+            <path d="M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8M12 8v13" />
+            <path d="M12 8c-1.5-2.8-5-3-5-1s2.5 1 5 1c2.5 0 5 1 5-1s-3.5-1.8-5 1z" />
+          </svg>
+          <span>Our<br />Gift Wishes</span>
+        </button>
+
+        <button type="button" class="quick-link" id="quickGalleryBtn">
+          <svg class="quick-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="16" rx="2" />
+            <circle cx="8.5" cy="9.5" r="1.5" fill="currentColor" stroke="none" />
+            <path d="M5 17l4.5-4.5 3.5 3.5 2.5-2.5L19 17" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Photo<br />Gallery</span>
+        </button>
+
+        <button type="button" class="quick-link" id="shareInviteBtn">
+          <svg class="quick-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="18" cy="5.5" r="2.5" />
+            <circle cx="6" cy="12" r="2.5" />
+            <circle cx="18" cy="18.5" r="2.5" />
+            <path d="m8.3 10.9 7.4-4.2M8.3 13.1l7.4 4.2" />
+          </svg>
+          <span>Share<br />Invitation</span>
+        </button>
+
+        <button type="button" class="quick-link" data-modal="contactModal">
+          <svg class="quick-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m4 7 8 6 8-6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Contact Us</span>
+        </button>
+      </section>
+    </div>
+
+    <!-- ==================== CLOSING & FOOTER ==================== -->
+    <footer class="closing-section">
+      <img src="assets/floral-corner.jpg" alt="" aria-hidden="true" class="floral floral-footer-bl" />
+      <img src="assets/floral-corner.jpg" alt="" aria-hidden="true" class="floral floral-footer-br" />
+
+      <div class="closing-inner">
+        <div class="closing-signature">
+          <p class="with-love">With love,</p>
+          <p class="signature-names">Kevin &amp; Eldin</p>
+          <svg class="heart-flourish" viewBox="0 0 220 28" fill="none" aria-hidden="true">
+            <path d="M8 14 H95" stroke="#B69362" stroke-width="1" />
+            <path d="M125 14 H212" stroke="#B69362" stroke-width="1" />
+            <path d="M110 24 C101 17 97 12 97 8.5 C97 5.5 99.5 3.5 102.5 3.5 C105.2 3.5 108 5.4 110 8 C112 5.4 114.8 3.5 117.5 3.5 C120.5 3.5 123 5.5 123 8.5 C123 12 119 17 110 24 Z" stroke="#9B784B" stroke-width="1.4" fill="none" />
+          </svg>
+        </div>
+
+        <div class="closing-message">
+          <p class="closing-note">We can't wait to celebrate with you!</p>
+          <div class="closing-heart-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <span class="gold-heart">&#9829;</span>
+            <span class="divider-line"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bar">
+        A CELEBRATION OF LOVE &bull; 2027
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==================== GALLERY LIGHTBOX MODAL ==================== -->
+  <div class="modal-backdrop" id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="galleryModalTitle" hidden>
+    <div class="modal-card modal-gallery">
+      <button type="button" class="modal-close" data-close-modal="galleryModal" aria-label="Close gallery">&times;</button>
+      <h3 class="script-heading modal-title" id="galleryModalTitle">Our Moments</h3>
+      <div class="gallery-stage">
+        <button type="button" class="gallery-nav gallery-prev" id="galleryPrev" aria-label="Previous photo">&#8249;</button>
+        <figure class="gallery-figure">
+          <img id="galleryActiveImg" src="assets/hero-couple.jpg" alt="" />
+          <figcaption id="galleryActiveCaption"></figcaption>
+        </figure>
+        <button type="button" class="gallery-nav gallery-next" id="galleryNext" aria-label="Next photo">&#8250;</button>
+      </div>
+      <div class="gallery-thumbs" id="galleryThumbs"></div>
+    </div>
+  </div>
+
+  <!-- ==================== GIFT WISHES MODAL ==================== -->
+  <div class="modal-backdrop" id="giftsModal" role="dialog" aria-modal="true" aria-labelledby="giftsModalTitle" hidden>
+    <div class="modal-card modal-compact">
+      <button type="button" class="modal-close" data-close-modal="giftsModal" aria-label="Close modal">&times;</button>
+      <h3 class="script-heading modal-title" id="giftsModalTitle">Our Gift Wishes</h3>
+      <p class="modal-body-text">
+        Your presence, prayers, and warm blessings on our wedding day are the greatest gift we could ever ask for.
+        Should you wish to bless us further as we build our new home together, your kind wishes and tokens of love are deeply appreciated.
+      </p>
+      <button type="button" class="btn-olive-pill modal-btn" data-close-modal="giftsModal">With Gratitude</button>
+    </div>
+  </div>
+
+  <!-- ==================== CONTACT MODAL ==================== -->
+  <div class="modal-backdrop" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle" hidden>
+    <div class="modal-card modal-compact">
+      <button type="button" class="modal-close" data-close-modal="contactModal" aria-label="Close modal">&times;</button>
+      <h3 class="script-heading modal-title" id="contactModalTitle">Contact Us</h3>
+      <p class="modal-body-text">
+        For travel assistance, ceremony timing updates, or any questions regarding our celebration at
+        <strong>St. Johns Puthenpally, Chingavanam</strong>, please feel free to reach out to the families of Kevin &amp; Eldin or submit a note via the RSVP card.
+      </p>
+      <div class="modal-actions-row">
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=St.+Johns+Puthenpally+Chingavanam+Kerala"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-olive-pill"
+        >Open Venue Map</a>
+        <button type="button" class="btn-outline-pill" data-close-modal="contactModal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
